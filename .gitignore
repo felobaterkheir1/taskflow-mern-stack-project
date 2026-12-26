@@ -1,0 +1,75 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+# ==========================================
+# NODE.JS DEPENDENCIES
+# ==========================================
+node_modules/
+
+# ==========================================
+# ENVIRONMENT VARIABLES
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# FRONTEND BUILD FILES
+# ==========================================
+frontend/dist/
+frontend/build/
+frontend/dist-ssr
+
+# ==========================================
+# BACKEND BUILD FILES
+# ==========================================
+backend/dist/
+backend/build/
+
+# ==========================================
+# LOG FILES
+# ==========================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==========================================
+# TESTING
+# ==========================================
+coverage/
+
+# ==========================================
+# EDITORS AND IDEs
+# ==========================================
+.vscode/
+.idea/
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+.DS_Store
+Thumbs.db
